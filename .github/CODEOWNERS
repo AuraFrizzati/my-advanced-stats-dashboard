@@ -6,7 +6,7 @@
 # This is how you enforce governance: critical scripts cannot be merged
 # without sign-off from a senior analyst. Quality and continuity, not policing!
 #
-# Format: <file pattern>  <@github-username or @org/team>
+# Format: <file pattern>  <@AuraFrizzati or @org/team>
 #
 # ── Instructions ─────────────────────────────────────────────────────────────
 # Replace @YOUR-GITHUB-USERNAME with your actual GitHub username.
@@ -19,11 +19,11 @@
 
 # The workshop notebook and any data scripts require senior review
 # (these are the files most likely to contain sensitive queries or data)
-/workshop/ @YOUR-GITHUB-USERNAME
+/workshop/ @AuraFrizzati
 
 # The live dashboard — requires sign-off before it goes public
-/docs/ @YOUR-GITHUB-USERNAME
+/docs/ @AuraFrizzati
 
 # CI/CD and configuration — only trusted admins should change these
-/.github/ @YOUR-GITHUB-USERNAME
-/.pre-commit-config.yaml @YOUR-GITHUB-USERNAME
+/.github/ @AuraFrizzati
+/.pre-commit-config.yaml @AuraFrizzati
